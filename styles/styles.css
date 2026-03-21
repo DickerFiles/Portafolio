@@ -1,3 +1,5 @@
+@import url('./globals.css');
+
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -66,7 +68,7 @@
 }
 
 .name {
-    font-family: 'Syne', sans-serif;
+    font-family: var(--font);
     font-size: 1.35rem;
     font-weight: 800;
     letter-spacing: -0.02em;
@@ -205,10 +207,21 @@
     animation: fadeUp 0.6s ease both;
 }
 
-.skill-card:nth-child(1) { animation-delay: 0.1s; }
-.skill-card:nth-child(2) { animation-delay: 0.2s; }
-.skill-card:nth-child(3) { animation-delay: 0.3s; }
-.skill-card:nth-child(4) { animation-delay: 0.4s; }
+.skill-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.skill-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.skill-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.skill-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
 
 .skill-card:hover {
     border-color: var(--accent);
@@ -227,10 +240,21 @@
     margin-bottom: 0.75rem;
 }
 
-.icon-java { background: rgba(99,  179, 237, 0.15); }
-.icon-py   { background: rgba(246, 173,  85, 0.15); }
-.icon-db   { background: rgba(72,  187, 120, 0.15); }
-.icon-ops  { background: rgba(99,  179, 237, 0.15); }
+.icon-java {
+    background: rgba(99, 179, 237, 0.15);
+}
+
+.icon-py {
+    background: rgba(246, 173, 85, 0.15);
+}
+
+.icon-db {
+    background: rgba(72, 187, 120, 0.15);
+}
+
+.icon-ops {
+    background: rgba(99, 179, 237, 0.15);
+}
 
 .skill-card h4 {
     font-family: 'Syne', sans-serif;
